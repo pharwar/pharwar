@@ -12,6 +12,7 @@ type Person = {
   image: string;
   bio: string;
   featured?: boolean;
+  contain?: boolean;
 };
 
 const leadership: Person[] = [
@@ -27,6 +28,7 @@ const leadership: Person[] = [
     role: "President",
     image: YI_MIN_TSENG_IMG,
     bio: "Yi Min Tseng serves as Chairwoman of Pharwar Pharmaceuticals, overseeing corporate strategy and development with a focus on innovation and scientific integrity. She also leads Glyseng, specializing in Low GI and ketogenic nutrition.",
+    contain: true,
   },
   {
     name: "Karl Lee",
@@ -68,7 +70,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 }
 
 function PersonImage({ person, large = false }: { person: Person; large?: boolean }) {
-  return <div className={`overflow-hidden rounded-2xl bg-[#dce9e3] ${large ? "aspect-[4/3] md:aspect-square" : "aspect-square"}`}><img src={person.image} alt={`${person.name} portrait`} loading="lazy" className="h-full w-full object-cover transition duration-500 hover:scale-105" /></div>;
+  return <div className={`overflow-hidden rounded-2xl bg-[#dce9e3] ${large ? "aspect-[4/3] md:aspect-square" : "aspect-square"}`}><img src={person.image} alt={`${person.name} portrait`} loading="lazy" className={`h-full w-full ${person.contain ? "object-contain object-bottom" : "object-cover"} transition duration-500 hover:scale-105`} /></div>;
 }
 
 export default function CompleteTeamSection() {
