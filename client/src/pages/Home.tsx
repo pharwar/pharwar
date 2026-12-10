@@ -1,4 +1,4 @@
-import TeamSection from "@/components/TeamSection";
+import CompleteTeamSection from "@/components/CompleteTeamSection";
 import {
   ArrowRight,
   CheckCircle2,
@@ -135,7 +135,7 @@ export default function Home() {
 
         <section className="px-4 py-24 sm:px-6 lg:py-32"><div className="container"><div className="max-w-2xl"><SectionLabel>Partner Fit</SectionLabel><h2 className="text-4xl font-semibold leading-tight tracking-tight text-[#12383c] sm:text-5xl">Who We Are Looking to Work With</h2></div><div className="mt-12 grid gap-5 lg:grid-cols-3">{partnerFits.map(({ icon: Icon, title, text }) => <div key={title} className="rounded-2xl border border-[#d6e1dc] bg-white p-7"><Icon className="text-[#0b7a75]" size={30} /><h3 className="mt-8 text-xl font-semibold leading-snug text-[#12383c]">{title}</h3><p className="mt-4 text-base leading-7 text-[#57716f]">{text}</p></div>)}</div><p className="mt-8 max-w-3xl text-sm leading-6 text-[#718783]">For investment discussions, the proposed use of funds, development milestones, and financing structure will be shared separately.</p></div></section>
 
-        <TeamSection />
+        <CompleteTeamSection />
 
         <section id="ip" className="px-4 py-24 sm:px-6 lg:py-32"><div className="container grid gap-14 lg:grid-cols-2"><div><SectionLabel>Intellectual Property</SectionLabel><h2 className="text-4xl font-semibold leading-tight tracking-tight text-[#12383c] sm:text-5xl">Intellectual Property and Licensing Scope</h2></div><div className="space-y-6 text-lg leading-8 text-[#57716f]"><FileText className="text-[#0b7a75]" size={32} /><p>Intellectual property is an important part of the evaluation process.</p><p>Relevant patent application information, ownership or licensing authority, and the scope of potentially available rights will be reviewed during diligence.</p><p>Any proposed transaction will be subject to confirmation of the relevant rights and existing obligations.</p><a href={`mailto:${CONTACT_EMAIL}?subject=Pharwar%20IP%20and%20Partnering%20Discussion`} className="inline-flex items-center gap-2 text-sm font-bold text-[#0b7a75]">Contact Us for a Partnering Discussion <ChevronRight size={17} /></a></div></div></section>
 
