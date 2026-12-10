@@ -3,7 +3,7 @@ const YI_MIN_TSENG_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/3105196634909563
 const DR_SAMUEL_WANG_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663490956302/cKNv2h4wx4kzgyQRdoGY9m/Dr.SamuelWang_f7f8c3e7.jpg";
 const DR_PEI_WEN_HSIEH_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663490956302/cKNv2h4wx4kzgyQRdoGY9m/SBLh2FUei3cV_e4449a8a.png";
 const DR_YUEH_TE_LIN_IMG = "/team/dr-yueh-te-lin.png";
-const PROF_ANN_SHYN_CHIANG_IMG = "/team/prof-ann-shyn-chiang.jpg";
+const PROF_ANN_SHYN_CHIANG_IMG = "/team/prof-ann-shyn-chiang.png";
 const CEO_KARL_LEE_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663490956302/cKNv2h4wx4kzgyQRdoGY9m/KarlLee_b4729e25.jpg";
 
 type Person = {
